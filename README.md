@@ -40,5 +40,5 @@ The codebase is modular, separating UI logic from data processing and API commun
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/yourusername/steam-truthfulness-analyzer.git](https://github.com/yourusername/steam-truthfulness-analyzer.git)
+git clone [https://github.com/neAkN/steam-analyzer.git](https://github.com/neAkN/steam-analyzer.git)
 cd steam-truthfulness-analyzer
